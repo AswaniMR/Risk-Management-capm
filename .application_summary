@@ -1,0 +1,5 @@
+{
+  "ProjectOverviewURL": "https://384f1473trial.launchpad.cfapps.ap21.hana.ondemand.com/lcapRiskManagement.RiskManagementLaunchpad-1.0.0/",
+  "DeployedUTCTime": "2026-01-15T10:13:08.542Z",
+  "ApplicationLogURL": "https://logs.cf.ap21.hana.ondemand.com/app/dashboards#/view/Overview?_g=(filters:!((query:(match_phrase:(component_name:RiskManagement-srv)))))"
+}
